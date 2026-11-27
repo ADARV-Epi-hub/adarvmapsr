@@ -217,6 +217,11 @@ adarvmapsr is developed by the **ADARV** team:
 7. Balaji S
 8. Dr. Deepana R
 
+Developed by ICMR National Institute of Epidemiology [ICMR-NIE], along with the
+Centre of Data for Public Good [CDPG], Isaac Centre for Public Health [ICPH] at
+Indian Institute of Science [IISc], with support from the Ajit Isaac Foundation
+[AIF].
+
 ## Data source
 
 The bundled India state and district boundaries are from the **Survey of India**,
