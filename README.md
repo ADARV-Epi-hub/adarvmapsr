@@ -4,7 +4,7 @@
 
 [![R >= 4.1](https://img.shields.io/badge/R-%3E%3D%204.1.0-blue.svg)](https://www.r-project.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/ADARV-Epi-hub/adarvmapsr/blob/main/LICENSE)
-[![Install from GitHub](https://img.shields.io/badge/install-GitHub-black.svg)](#guide-for-developers)
+[![CRAN status](https://www.r-pkg.org/badges/version/adarvmapsr)](https://CRAN.R-project.org/package=adarvmapsr)
 
 AdarvMaps turns a spreadsheet of latitude and longitude from the field into a polished,
 interactive HTML map. You can open the map in any browser, personalise it, and download
@@ -59,14 +59,13 @@ Go to **[posit.cloud](https://posit.cloud)**, sign up free, and click
 **New Project → New RStudio Project**. The box where you type is called the *Console*.
 
 ### Step 2 — Start AdarvMaps
-Paste these three lines into the Console and press **Enter**:
+Paste these two lines into the Console and press **Enter**:
 ```r
-install.packages("remotes")
-remotes::install_github("ADARV-Epi-hub/adarvmapsr")
+install.packages("adarvmapsr")
 library(adarvmapsr); adarvmapsr()
 ```
-The first two lines install AdarvMaps (a couple of minutes the first time — that's normal);
-the third line starts the guided wizard.
+The first line installs AdarvMaps (a couple of minutes the first time — that's normal);
+the second line starts the guided wizard.
 
 ### Step 3 — Answer the questions
 AdarvMaps asks **five** questions. For each one it shows its own best guess in **[brackets]** —
@@ -127,8 +126,11 @@ Once you've answered all five, AdarvMaps builds the map as an HTML file.
 
 ### Step 1 — Install
 ```r
+install.packages("adarvmapsr")
+
+# Development version from GitHub:
 # install.packages("remotes")
-remotes::install_github("ADARV-Epi-hub/adarvmapsr")
+# remotes::install_github("ADARV-Epi-hub/adarvmapsr")
 ```
 R >= 4.1. On Linux, `sf` needs `libgdal-dev`, `libproj-dev`, and `libgeos-dev`
 ([sf guide](https://r-spatial.github.io/sf/#installing)); Windows and macOS install a binary.
